@@ -20,7 +20,7 @@ live tuning sliders and a debug view.
 - **Live sliders and a debug view** to tune parameters by looking at the intermediate masks
 - **Clean, modular code**: one responsibility per file, all parameters in a single config
 
-! [example result](sample/result.gif)
+![example result](sample/result.gif)
 
 ## How it works
 
@@ -168,7 +168,7 @@ Open the debug view (`d`) and pause (`Space`), then match what you see:
 
 - Needs a **static camera**. Even a sub-pixel camera shake makes every sharp edge look like a change.
 
-! [Result on static camera](sample/result_2.gif)
+![Result on static camera](sample/result_2.gif)
 
 - Surveillance cameras with strong auto-exposure and mostly dark scenes are hard: dark clothing on a dark
   background has almost no contrast. Brightness compensation helps with the exposure shifts but not with low contrast.
@@ -177,7 +177,7 @@ Open the debug view (`d`) and pause (`Space`), then match what you see:
 - Shadow removal cannot tell a **dark gray/black object on a gray background** (or any monochrome video) from a shadow,
   and may remove it. Turn it off with `r` for black-and-white footage.
 
-! [Result on Dark condition](sample/result_3.gif)
+![Result on Dark condition](sample/result_3.gif)
 
 - Merging nearby fragments can also join two objects that are close together.
 - With the adaptive background, an object that is moved **permanently** keeps being reported until the
